@@ -9,6 +9,7 @@ COPY app.py .
 COPY leaderboard ./leaderboard
 COPY static ./static
 
+ENV GRADIO_SERVER_NAME=0.0.0.0
 EXPOSE 7860
 
 ENTRYPOINT ["python", "app.py"]

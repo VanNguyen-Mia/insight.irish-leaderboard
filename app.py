@@ -6,4 +6,5 @@ app = build_app()
 
 
 if __name__ == "__main__":
-    app.launch(server_name="0.0.0.0", server_port=7860, favicon_path=str(APP_ICON_PATH))
+    # Host comes from GRADIO_SERVER_NAME (default 127.0.0.1); the Dockerfile sets it to 0.0.0.0.
+    app.launch(server_port=7860, favicon_path=str(APP_ICON_PATH))
